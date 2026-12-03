@@ -1,0 +1,14 @@
+C:\Users\miron\OneDrive\Documents\GitHub\oop_labs\lab_0\bin\Debug\net10.0\lab_0.exe
+C:\Users\miron\OneDrive\Documents\GitHub\oop_labs\lab_0\bin\Debug\net10.0\lab_0.deps.json
+C:\Users\miron\OneDrive\Documents\GitHub\oop_labs\lab_0\bin\Debug\net10.0\lab_0.runtimeconfig.json
+C:\Users\miron\OneDrive\Documents\GitHub\oop_labs\lab_0\bin\Debug\net10.0\lab_0.dll
+C:\Users\miron\OneDrive\Documents\GitHub\oop_labs\lab_0\bin\Debug\net10.0\lab_0.pdb
+C:\Users\miron\OneDrive\Documents\GitHub\oop_labs\lab_0\obj\Debug\net10.0\lab_0.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\miron\OneDrive\Documents\GitHub\oop_labs\lab_0\obj\Debug\net10.0\lab_0.AssemblyInfoInputs.cache
+C:\Users\miron\OneDrive\Documents\GitHub\oop_labs\lab_0\obj\Debug\net10.0\lab_0.AssemblyInfo.cs
+C:\Users\miron\OneDrive\Documents\GitHub\oop_labs\lab_0\obj\Debug\net10.0\lab_0.csproj.CoreCompileInputs.cache
+C:\Users\miron\OneDrive\Documents\GitHub\oop_labs\lab_0\obj\Debug\net10.0\lab_0.dll
+C:\Users\miron\OneDrive\Documents\GitHub\oop_labs\lab_0\obj\Debug\net10.0\refint\lab_0.dll
+C:\Users\miron\OneDrive\Documents\GitHub\oop_labs\lab_0\obj\Debug\net10.0\lab_0.pdb
+C:\Users\miron\OneDrive\Documents\GitHub\oop_labs\lab_0\obj\Debug\net10.0\lab_0.genruntimeconfig.cache
+C:\Users\miron\OneDrive\Documents\GitHub\oop_labs\lab_0\obj\Debug\net10.0\ref\lab_0.dll
